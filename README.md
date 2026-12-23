@@ -1,78 +1,49 @@
-<!-- HEADER BANNER WITH AUTO-FETCHING PROFILE PICTURE -->
-<p align="center">
-  <a href="https://saadi-pixel.github.io">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=220&section=header&text=saadi--pixel&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" alt="saadi-pixel Banner" />
-  </a>
-</p>
-<h1 align="center">Hi there, I'm Muhammad Saad 👋</h1>
+<a href="https://saadi-pixel.github.io"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=220&section=header&text=saadi-pixel&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" alt="saadi-pixel banner"></a>
 
-<!-- ANIMATED TYPING SUBHEADER -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0284C7&center=true&vcenter=true&width=600&height=45&lines=Google+Certified+PromptEngineering+Specialist;AI+%26+Machine+Learning+Enthusiast;GenAI+%26+RAG+Pipeline+learner;Python+%26+C%2B%2B+Programmer;Building+Intelligent+Applications" alt="Typing SVG" />
-  </a>
-</p>
+# Hi there, I'm Muhammad Saad 👋
 
-<p align="center">
-  📍 <b>Location:</b> Muzaffarabad, Azad Kashmir, Pakistan
-</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0284C7&center=true&vCenter=true&width=600&height=45&lines=BS+Artificial+Intelligence+Student;AI+%26+Machine+Learning+Enthusiast;GenAI+%26+RAG+Learner;Python+%26+C%2B%2B+Programmer" alt="Typing intro"></p>
+
+📍 **Location:** Muzaffarabad, Azad Kashmir, Pakistan
 
 ## 📬 Connect With Me
 
-<p align="left">
-  <a href="mailto:khokharsaad961@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Direct%20Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="http://www.linkedin.com/in/muhammad-saad-722943339" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://huggingface.co/Muhammad Saad" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-</p>
-
-
+[![Email](https://img.shields.io/badge/Email-Direct%20Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khokharsaad961@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saad-4a0819445)
 
 ---
 
 ## 🛠️ Technical Skills
 
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,git,github,vscode)](https://skillicons.dev)
+![My Skills](https://skillicons.dev/icons?i=py,cpp,git,github,vscode)
+
+## 🚀 Featured Projects
+
+- **[studybuddy-ai](https://github.com/Saadi-pixel/studybuddy-ai)**: AI study companion with chat, flashcards, quizzes and voice tutoring (Google Gemini, TypeScript)
+- **[BookKeeper-CLI](https://github.com/Saadi-pixel/BookKeeper-CLI)**: C++ command-line library manager
+- **[Cpp-Grade-Master](https://github.com/Saadi-pixel/Cpp-Grade-Master)**: C++ student grading system
+- **[small-python-problems](https://github.com/Saadi-pixel/small-python-problems)**: Python scripts and logic exercises
 
 ---
 
-## 📜 Verified Credly & Certifications
+## 📜 Certifications
 
-<p align="left">
-  <a href="https://www.credly.com/users/muhammad-saad.56bc31e6" target="_blank"><img src="https://img.shields.io/badge/Credly-Verified%20Profile-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Profile" /></a>
-  <a href="https://www.credly.com/users/muhammad-saad.56bc31e6" target="_blank"><img src="https://img.shields.io/badge/Google-Prompting%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials" /></a>
-  <a href="https://www.credly.com/users/muhammad-saad.56bc31e6" target="_blank"><img src="https://img.shields.io/badge/Cisco-Python%20Essentials%201-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Python Essentials 1" /></a>
-  
-  
-</p>
-- 🏆 **CS50's Introduction to Programming with Python** – *HarvardX*
-- 🏆 **Python Essentials 1** – *Cisco Networking Academy*
-- 🏆 **Google Prompting Essentials** – *Google*
-- 🏆 **Design Prompts for Everyday Work Tasks** – *Coursera / Google*
-- 🏆 **AI for Research and Insights**
-- 🏆 **AI Fundamentals**
-- 🏆 **Google Ads for Beginners**
-- 🏆 **AI Skills for Students**
+[![Credly](https://img.shields.io/badge/Credly-Verified%20Profile-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/muhammad-saad.56bc31e6)
 
----
+- 🏆 **Generative AI Application Developer** (Top Performer), HEC-NCEAC
+- 🏆 **CS50's Introduction to Programming with Python**, HarvardX
+- 🏆 **Python Essentials 1**, Cisco Networking Academy
+- 🏆 **Google Prompting Essentials**, Google
 
 ## 🎓 Education
 
 | Degree / Program | Institution | Status |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | **BS in Artificial Intelligence** | University of Azad Jammu and Kashmir | Present |
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saadi-pixel&show_icons=true&theme=radial" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saadi-pixel&layout=compact&theme=radial" alt="Top Languages" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saadi-pixel&show_icons=true&theme=radial&count_private=true" alt="Muhammad Saad's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saadi-pixel&layout=compact&theme=radial&hide=html,css" alt="Top Languages" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saadi-pixel&theme=radial" alt="GitHub Streak Stats" width="96%" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Saadi-pixel&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Saadi-pixel&layout=compact&theme=radical)
