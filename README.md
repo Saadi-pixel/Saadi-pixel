@@ -19,7 +19,7 @@
 
 ## 🚀 Featured Projects
 
-- **[studybuddy-ai](https://github.com/Saadi-pixel/studybuddy-ai)**: AI study companion with chat, flashcards, quizzes and voice tutoring (Google Gemini, TypeScript)
+- **[Study-Buddy-AI](https://github.com/Saadi-pixel/Study-Buddy-AI)**: AI study companion with chat, flashcards, quizzes and voice tutoring (Google Gemini, TypeScript)
 - **[BookKeeper-CLI](https://github.com/Saadi-pixel/BookKeeper-CLI)**: C++ command-line library manager
 - **[Cpp-Grade-Master](https://github.com/Saadi-pixel/Cpp-Grade-Master)**: C++ student grading system
 - **[small-python-problems](https://github.com/Saadi-pixel/small-python-problems)**: Python scripts and logic exercises
